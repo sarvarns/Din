@@ -1223,8 +1223,8 @@
 
           <label for="gemini-model" style="display:block; margin-top:12px;"><strong>Model:</strong></label>
           <select id="gemini-model" style="margin-top:6px;">
-            <option value="gemini-2.5-flash">gemini-2.5-flash (Tez va tavsiya etiladi)</option>
-            <option value="gemini-2.5-pro">gemini-2.5-pro (Chuqur tahlil)</option>
+            <option value="gemini-3.5-flash">gemini-3.5-flash (Tez va tavsiya etiladi)</option>
+            <option value="gemini-3.5-pro">gemini-3.5-pro (Chuqur tahlil)</option>
           </select>
 
           <div class="btn-group" style="margin-top:14px;">
@@ -2274,7 +2274,7 @@
       const userQ = document.getElementById('ans-q').value.trim();
       const userTerms = currentTicket.terms.map((_, i) => document.getElementById(`ans-t-${i}`).value.trim());
       const apiKey = (localStorage.getItem('gemini_api_key') || '').trim();
-      const model = localStorage.getItem('gemini_model') || 'gemini-2.5-flash';
+      const model = localStorage.getItem('gemini_model') || 'gemini-3.5-flash';
 
       if (forceOffline || !apiKey) {
         const qNorm = normalizeForMatch(userQ);
@@ -2876,7 +2876,7 @@ Vazifang (o‘zbek tilida, aniq va tushunarli formatda):
       }
 
       document.getElementById('gemini-api-key').value = localStorage.getItem('gemini_api_key') || '';
-      document.getElementById('gemini-model').value = localStorage.getItem('gemini_model') || 'gemini-2.5-flash';
+      document.getElementById('gemini-model').value = localStorage.getItem('gemini_model') || 'gemini-3.5-flash';
 
       updateProgressSummary();
       buildAlphaBar();
